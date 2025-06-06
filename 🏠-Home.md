@@ -22,7 +22,7 @@ Git
 
 Android/iOS device or emulator
 
-1. Installation
+## Installation
 1. bash
 1. Copy
 1. Edit
