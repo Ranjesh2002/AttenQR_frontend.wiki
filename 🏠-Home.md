@@ -53,7 +53,4 @@ View past records and filter by date/session
 Generate QR codes per session
 View who has attended and export data
 
-## ⚙️ Technologies Used
-
-Stack | Technology
 
