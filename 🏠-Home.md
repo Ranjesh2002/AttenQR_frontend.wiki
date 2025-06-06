@@ -11,3 +11,23 @@ QR code scanning for attendance (for students)
 Real-time attendance records
 
 Cross-platform support via Expo (React Native)
+
+🚀 Getting Started
+Prerequisites
+Node.js & npm
+
+Expo CLI: npm install -g expo-cli
+
+Git
+
+Android/iOS device or emulator
+
+Installation
+bash
+Copy
+Edit
+git clone https://github.com/your-username/qr-attendance-system.git
+cd qr-attendance-system
+npm install
+expo start
+
