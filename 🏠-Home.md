@@ -22,12 +22,12 @@ Git
 
 Android/iOS device or emulator
 
-Installation
-bash
-Copy
-Edit
-git clone https://github.com/your-username/qr-attendance-system.git
-cd qr-attendance-system
-npm install
-expo start
+## Installation
+__bash
+__Copy
+_Edit_
+_git clone https://github.com/your-username/qr-attendance-system.git_
+_cd qr-attendance-system_
+_npm install_
+_expo start_
 
