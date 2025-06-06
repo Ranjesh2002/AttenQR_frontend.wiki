@@ -54,18 +54,6 @@ Generate QR codes per session
 View who has attended and export data
 
 ## ⚙️ Technologies Used
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Stack | Technology
--- | --
-Frontend | React Native (Expo)
-Backend | Node.js / Firebase (choose based on your setup)
-Database | Firebase Firestore / MongoDB
-UI | Bootstrap or custom styles
-QR Scanning | expo-barcode-scanner
-Auth | Firebase Auth / JWT
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+Stack | Technology
+
