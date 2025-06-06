@@ -12,7 +12,7 @@ Real-time attendance records
 
 Cross-platform support via Expo (React Native)
 
-🚀 Getting Started
+## 🚀 Getting Started
 Prerequisites
 Node.js & npm
 
@@ -23,11 +23,11 @@ Git
 Android/iOS device or emulator
 
 ## Installation
-__bash
-__Copy
-_Edit_
-_git clone https://github.com/your-username/qr-attendance-system.git_
-_cd qr-attendance-system_
-_npm install_
-_expo start_
+### bash
+### Copy
+### Edit
+### git clone https://github.com/your-username/qr-attendance-system.git
+### cd qr-attendance-system
+### npm install
+### expo start
 
