@@ -31,3 +31,41 @@ Android/iOS device or emulator
 1. npm install
 1. expo start
 
+## Running on Your Device
+Install Expo Go from Google Play or Apple App Store.
+Run expo start in your terminal.
+Scan the QR code using the Expo Go app.
+
+## 📱 Features
+### 🔐 User Authentication
+Login and register with email and password
+Role-based access (Admin/Teacher vs. Student)
+
+### 📷 QR Code Scanning
+Students scan a QR code to mark their attendance
+QR scanner built with expo-camera and expo-barcode-scanner
+
+### 🧾 Attendance Records
+Backend (e.g., Firebase or Express.js) stores attendance logs
+View past records and filter by date/session
+
+### 🧑‍🏫 Admin Panel
+Generate QR codes per session
+View who has attended and export data
+
+## ⚙️ Technologies Used
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Stack | Technology
+-- | --
+Frontend | React Native (Expo)
+Backend | Node.js / Firebase (choose based on your setup)
+Database | Firebase Firestore / MongoDB
+UI | Bootstrap or custom styles
+QR Scanning | expo-barcode-scanner
+Auth | Firebase Auth / JWT
+
+</body></html><!--EndFragment-->
+</body>
+</html>
